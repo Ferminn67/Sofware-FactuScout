@@ -1,0 +1,20 @@
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\bin\Debug\net8.0-windows\Software FactuScout.exe
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\bin\Debug\net8.0-windows\Software FactuScout.deps.json
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\bin\Debug\net8.0-windows\Software FactuScout.runtimeconfig.json
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\bin\Debug\net8.0-windows\Software FactuScout.dll
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\bin\Debug\net8.0-windows\Software FactuScout.pdb
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software_FactuScout.Form1.resources
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software_FactuScout.Properties.Resources.resources
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software FactuScout.csproj.GenerateResource.cache
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software FactuScout.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software FactuScout.AssemblyInfoInputs.cache
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software FactuScout.AssemblyInfo.cs
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software FactuScout.csproj.CoreCompileInputs.cache
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software FactuScout.dll
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\refint\Software FactuScout.dll
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software FactuScout.pdb
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software FactuScout.genruntimeconfig.cache
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\ref\Software FactuScout.dll
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software_FactuScout.Form2.resources
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software_FactuScout.Form3.resources
+C:\Users\Eliseo Fermin\source\repos\Software FactuScout\Software FactuScout\obj\Debug\net8.0-windows\Software_FactuScout.Form4.resources
